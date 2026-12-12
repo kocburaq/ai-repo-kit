@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-12",
+  "modules": [
+    {"from": "install.py", "to": "ai_repo_kit.install_ops", "confidence": "static"},
+    {"from": "ai_repo_kit.search", "to": "SQLite index and source files", "confidence": "static"},
+    {"from": "ai_repo_kit.sync", "to": "ai_repo_kit.indexer", "confidence": "static"}
+  ],
+  "external": [
+    {"name": "git", "required": false, "purpose": "tracked files and change status"},
+    {"name": "ripgrep", "required": false, "purpose": "faster literal source matching"},
+    {"name": "tree-sitter-language-pack", "required": false, "purpose": "more precise multi-language parsing"}
+  ],
+  "unverified": []
+}

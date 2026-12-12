@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "max_file_bytes": 2000000,
+  "exclude": [
+    ".git/",
+    "node_modules/",
+    ".venv/",
+    "venv/",
+    "__pycache__/",
+    "dist/",
+    "build/",
+    "coverage/",
+    "datasets/",
+    "weights/",
+    "checkpoints/",
+    "runs/",
+    ".ai/cache/",
+    ".ai/archive/",
+    ".ai/backups/",
+    ".ai/scripts/",
+    ".ai/prompts/",
+    ".ai/install-manifest.json",
+    ".env",
+    ".env.*",
+    "*.pt",
+    "*.pth",
+    "*.onnx",
+    "*.engine",
+    "*.safetensors",
+    "*.gguf",
+    "*.bin",
+    "*.zip",
+    "*.tar",
+    "*.log",
+    "*.pem",
+    "*.key"
+  ],
+  "memory_limits": {
+    "STATE.md": 30000,
+    "REPO_MAP.md": 50000,
+    "HANDOFF.md": 30000
+  },
+  "search": {
+    "default_limit": 20,
+    "default_max_files": 10,
+    "default_max_lines": 240,
+    "default_max_tokens": 4000,
+    "context_lines": 3
+  },
+  "index": {
+    "include_untracked": true,
+    "prefer_git": true
+  }
+}

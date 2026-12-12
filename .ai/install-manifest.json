@@ -1,0 +1,140 @@
+{
+  "files": {
+    ".ai/.gitignore": {
+      "kind": "infrastructure",
+      "sha256": "cab62afe95ac381f796dff4b13ced24a30108a3f4828c6172d3626adadcd4337"
+    },
+    ".ai/ARCHITECTURE.md": {
+      "kind": "memory",
+      "sha256": "614f890a3d024b65a6e370f89451bb5cef14e8778a51cc121ee4a5922eec95ed"
+    },
+    ".ai/CONFIG.json": {
+      "kind": "memory",
+      "sha256": "789ce0572cfab7bc687eddf1300c88705dc1e7835d7077e067d5e694cd5e6a13"
+    },
+    ".ai/DECISIONS.md": {
+      "kind": "memory",
+      "sha256": "30f0a9911cfc6175008dfb2e94d9534c5e713039846625e0e4ff58f61dec7cbe"
+    },
+    ".ai/DEPENDENCIES.json": {
+      "kind": "memory",
+      "sha256": "74e6daccb0757d252874e13cbd0e81fc2cadca6e804a451a83d9ade121cffa8f"
+    },
+    ".ai/HANDOFF.md": {
+      "kind": "memory",
+      "sha256": "6004eb04e97e761618d6f58dd1a5fe211dac96476c1bba41c4486c422516576e"
+    },
+    ".ai/PROJECT.md": {
+      "kind": "memory",
+      "sha256": "c845b896ffb98894c609a6d436ae4089b89306d9cdbb55b8195d4811538edcac"
+    },
+    ".ai/REPO_MAP.md": {
+      "kind": "memory",
+      "sha256": "226b98f98ed3ecdcc91a462d05c6d4f2d251e5ae452119c5fd57e6604936dd14"
+    },
+    ".ai/STATE.md": {
+      "kind": "memory",
+      "sha256": "3c69514707ad61692e50a515cda1ac7e8b864055b526e32cba0e051b58f438f1"
+    },
+    ".ai/TASKS.md": {
+      "kind": "memory",
+      "sha256": "f08585b04ee17cdae7058a29d895c1e5436b6576951ff6c25b661839b5bef4bf"
+    },
+    ".ai/TESTING.md": {
+      "kind": "memory",
+      "sha256": "f98937a685a5588f6c473b80dc6e0e6cee3d7cea01fafe4596d1d9b79aab273a"
+    },
+    ".ai/archive/.gitkeep": {
+      "kind": "memory",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    ".ai/modules/README.md": {
+      "kind": "memory",
+      "sha256": "0840f9b95ffbef5754296ff71db57b6ab7e335e2b6ba4b789e6ecc7f95167e40"
+    },
+    ".ai/prompts/BOOTSTRAP.md": {
+      "kind": "infrastructure",
+      "sha256": "ebd4ccc885daa003084745f5357572748e5c1243ef2d87c550730e1fcb3b2635"
+    },
+    ".ai/prompts/DEVELOP.md": {
+      "kind": "infrastructure",
+      "sha256": "c554e18262b42a9e9f878d14dd3ad5af4f4a5243e73d2eddf877f69e90442a2c"
+    },
+    ".ai/prompts/HANDOFF.md": {
+      "kind": "infrastructure",
+      "sha256": "2d7491386492cc097fe3c488df249d37ceb89dd281ca7023627145fd6ceac0fa"
+    },
+    ".ai/prompts/REVIEW.md": {
+      "kind": "infrastructure",
+      "sha256": "e241fe47a01024fe4563d93ecc93174120fb172244ee536e913fb4d4270171ef"
+    },
+    ".ai/scripts/ai_repo_kit/__init__.py": {
+      "kind": "infrastructure",
+      "sha256": "5f2c440df17a2d426c6a05f17637f69dad1d63fdda516f8fee24bab348e055e9"
+    },
+    ".ai/scripts/ai_repo_kit/commands.py": {
+      "kind": "infrastructure",
+      "sha256": "d671bd8319b81d82dc16840582cd807467e39399c1f34bbe1ca96ee6514b37e9"
+    },
+    ".ai/scripts/ai_repo_kit/config.py": {
+      "kind": "infrastructure",
+      "sha256": "3f6cf7df6ad412d1791facd6db17d84533007127b4f965b59df6846d90a7fbc6"
+    },
+    ".ai/scripts/ai_repo_kit/constants.py": {
+      "kind": "infrastructure",
+      "sha256": "71928722a950e8be10877227c88e3ab53d14f57aabf25c4fea03da8bad66bbf4"
+    },
+    ".ai/scripts/ai_repo_kit/doctor.py": {
+      "kind": "infrastructure",
+      "sha256": "3b71eea381f4b5c45d9d87980cd99e2fcf603aa89117522e5a2fbaa8b6f924b9"
+    },
+    ".ai/scripts/ai_repo_kit/files.py": {
+      "kind": "infrastructure",
+      "sha256": "5922194497f0c20fa5ef95b9f42aed0ad12bec95682883a4334cb866e9367f2d"
+    },
+    ".ai/scripts/ai_repo_kit/indexer.py": {
+      "kind": "infrastructure",
+      "sha256": "0696be48bf97d032cc1287259b0316d2c3d7fba6691b512db0eb699b2dbe3cc7"
+    },
+    ".ai/scripts/ai_repo_kit/install_ops.py": {
+      "kind": "infrastructure",
+      "sha256": "dda9b5df174ac8eb8d392e37dcbc0f300f10a871ad8993e359da81d34638334e"
+    },
+    ".ai/scripts/ai_repo_kit/search.py": {
+      "kind": "infrastructure",
+      "sha256": "7d88a88e057c53cc96aeb2a15f007ebb1f4a0c2e7d453c6375be3b5a87d1cf08"
+    },
+    ".ai/scripts/ai_repo_kit/sync.py": {
+      "kind": "infrastructure",
+      "sha256": "ea5f2f1c8df123db2422128449dc8703acc76c965ec14c45aa976f6bca764555"
+    },
+    ".ai/scripts/ai_repo_kit/validation.py": {
+      "kind": "infrastructure",
+      "sha256": "384683aa5eb224e650a060f35a44bb7b453cca57ffc0328c4215f77e48e73800"
+    },
+    ".ai/scripts/doctor.py": {
+      "kind": "infrastructure",
+      "sha256": "3304adecc656615321dfec1c5a70ae242c1b0fa403d2cbf1f8184778b1b89d47"
+    },
+    ".ai/scripts/find_context.py": {
+      "kind": "infrastructure",
+      "sha256": "3ce79d0d512eed9d72e767fa689236b90e7ff102f45b9a735e8a78c21cc44dbf"
+    },
+    ".ai/scripts/index_repo.py": {
+      "kind": "infrastructure",
+      "sha256": "3518dcfa2c87896ed1680866e43438b56f7f85ae0c16da332128354762663e77"
+    },
+    ".ai/scripts/sync_context.py": {
+      "kind": "infrastructure",
+      "sha256": "f8784b2981c0618a452c7805c23b6dd8989619cc1f40b18ec30e8b3bbcae8462"
+    },
+    ".ai/scripts/validate.py": {
+      "kind": "infrastructure",
+      "sha256": "1d6c5c9d13f6e3801937bae370fc37b06f477ba83157ec1f52bbd2c65491abb9"
+    }
+  },
+  "installed_at": "2026-12-12T11:01:19.882086+00:00",
+  "kit_version": "0.1.0",
+  "python": "3.14.7",
+  "schema_version": 1
+}
